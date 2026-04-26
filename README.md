@@ -36,6 +36,8 @@ CAUADKO4RAYWSOLBMXZDZ34OBWGFPZONCJUGQUDY36ZMZ6ZKHOHKMP5X
 
 ## Explorer Screenshot:
 ![screenshot](contract1.png)
+<img width="1362" height="638" alt="image" src="https://github.com/user-attachments/assets/13929f46-5893-4b63-81f4-635c6d617e9e" />
+
 
 ## Future Scope
 
